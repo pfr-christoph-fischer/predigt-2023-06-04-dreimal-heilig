@@ -10,9 +10,9 @@ series: Trinitatiszeit 2023
 summary: "Wie ist Gott denn wirklich? Bilder können ihn fassen. Aber sie können Mut machen! Bilder von Gott, der für uns da ist..."
 source: pfarrplaner
 source_id: "377@www.pfarrplaner.de"
-cover: cover.
+cover: dreimal-heilig.jpg
 cover_alt: "Titelbild zur Predigt \"Dreimal heilig\"."
-audio: audio.mp3
+audio: dreimal-heilig.mp3
 audio_duration: "15:00"
 legacy_id: 377
 events:
